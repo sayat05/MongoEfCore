@@ -9,8 +9,7 @@ public class UserConfig : IEntityTypeConfiguration<UserMongo>
 {
     public void Configure(EntityTypeBuilder<UserMongo> builder)
     {
-        builder.ToCollection("users").HasKey(u => u.Id);
-        builder.HasIndex(u => u.Email).IsUnique();
+        builder.ToCollection("users").HasKey(u => u.Id); 
     }
     
 }

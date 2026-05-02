@@ -15,6 +15,7 @@ public class UserRepository(MyAppContext context) : IUserRepo
             Id = u.Id,
             Name = u.Name,
             Age = u.Age,
+            PhoneNumber = u.PhoneNumber,
             Email = u.Email
         });
     }
@@ -25,6 +26,7 @@ public class UserRepository(MyAppContext context) : IUserRepo
         {
             Name = user.Name,
             Age = user.Age,
+            PhoneNumber = user.PhoneNumber,
             Email = user.Email
         };
         var entity = (await context.Users.AddAsync(userMongo)).Entity;
@@ -35,6 +37,7 @@ public class UserRepository(MyAppContext context) : IUserRepo
             Id = entity.Id,
             Name = entity.Name,
             Age = entity.Age,
+            PhoneNumber = entity.PhoneNumber,
             Email = entity.Email
         };
     }
@@ -50,6 +53,7 @@ public class UserRepository(MyAppContext context) : IUserRepo
             Id = userMongo.Id,
             Name = userMongo.Name,
             Age = userMongo.Age,
+            PhoneNumber = userMongo.PhoneNumber,
             Email = userMongo.Email
         };
     }

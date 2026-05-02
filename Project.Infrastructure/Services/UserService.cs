@@ -17,6 +17,7 @@ public class UserService(IUserRepo repo) : IUserService
         {
             Name = dto.Name,
             Age = dto.Age,
+            PhoneNumber = dto.PhoneNumber,
             Email = dto.Email
         };
         return repo.Add(user);
